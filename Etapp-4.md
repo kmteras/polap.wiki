@@ -1,0 +1,9 @@
+* Andmete surumine (st. data push)
+* Pangalingi kasutamine
+* Autentimine (Facebook, Google Account, Live Id, OpenId, LDAP/Kerberos, ...)
+* AJAX kasutamine
+* Veebilehel sisu esitamine kaardil
+* Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
+* mitmekeelne kasutajaliides
+* Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
+* Otsingumootoritele optimeerimine
