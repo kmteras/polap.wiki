@@ -1,0 +1,1 @@
+* [Rakenduse ülesseadmine testkeskkonda](https://courses.cs.ut.ee/2018/vl/spring/Main/Testkeskkond) (5p)
