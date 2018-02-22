@@ -1,4 +1,6 @@
 Welcome to the web_application wiki!
+[[Projektiplaan|Projektiplaan]]
+
 * [[Etapp 1|Etapp 1]]
 * [[Etapp 2|Etapp 2]]
 * [[Etapp 3|Etapp 3]]
