@@ -8,4 +8,4 @@ Welcome to the web_application wiki!
 * [[Etapp 5|Etapp 5]]
 * [[Etapp 6|Etapp 6]]
 
-Liikmed: Johannes Taaniel Jürjo, Karl Martin Teras ja Andreas Vija
+Liikmed: [Johannes Taaniel Jürjo](https://github.com/Vares), [Karl Martin Teras](https://github.com/Teras23) ja [Andreas Vija](https://github.com/andreasvija)
