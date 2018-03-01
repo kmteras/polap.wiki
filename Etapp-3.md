@@ -1,5 +1,5 @@
 | Ülesanne | Etapp | Punktid |
-| --- | --- |
+| --- | --- | --- |
 | Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele | 3. | 1p |
 | Leheosade hilisem laadimine | 3. | 1p |
 | interaktiivne ehk rakendusesisene abiinfo | 3. | 1p |
