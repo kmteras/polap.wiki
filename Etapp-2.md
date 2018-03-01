@@ -1,5 +1,3 @@
-Projekteeritud: 
-
 | Ülesanne | Etapp | Punktid |
 | --- | --- | --- |
 
