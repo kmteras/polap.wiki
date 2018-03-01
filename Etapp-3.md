@@ -1,13 +1,18 @@
-1p/võte
-* Andmete salvestamine andmebaasi
-* Andmebaasi andmete esitamine (sh. JOIN lause)
-* Agregeeritud andmete esitamine
-* Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (Soovitatud raamat: JavaScript: The Good Parts - võimalik laenutada ka kooli raamatukogust)
-* Leheosade hilisem laadimine
-* interaktiivne ehk rakendusesisene abiinfo
-* AJAX viited (bookmarks)
-* XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks)
-* Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
-* CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili
-* Automaatteavitus
-* Faililaadimisevorm
+| Ülesanne | punktid |
+| --- | --- |
+| Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele | 1p |
+| Leheosade hilisem laadimine | 1p |
+| interaktiivne ehk rakendusesisene abiinfo | 1p |
+| AJAX viited | 1p |
+| XML-põhiste keelte kooskasutus | 1p |
+| Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna | 1p |
+| CDN failide test | 1p |
+| Automaatteavitus | 1p | 
+| Faililaadimisevorm | 1p |
+
+Projekteeritud: 
+
+| Ülesanne | etapp | punktid |
+| --- | --- | --- |
+
+Kokku punkte:
