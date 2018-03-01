@@ -1,6 +1,6 @@
 Projekteeritud: 
 
-| Ülesanne | etapp | punktid |
+| Ülesanne | Etapp | Punktid |
 | --- | --- | --- |
 
 Kokku punkte: 
