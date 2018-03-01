@@ -1,6 +1,6 @@
 1p/võte
-* [Andmete salvestamine andmebaasi](https://courses.cs.ut.ee/2018/vl/spring/Main/Andmebaas)
-* [Andmebaasi andmete esitamine (sh. JOIN lause)](https://courses.cs.ut.ee/2018/vl/spring/Main/Andmebaas)
+* Andmete salvestamine andmebaasi
+* Andmebaasi andmete esitamine (sh. JOIN lause)
 * Agregeeritud andmete esitamine
 * Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (Soovitatud raamat: JavaScript: The Good Parts - võimalik laenutada ka kooli raamatukogust)
 * Leheosade hilisem laadimine
