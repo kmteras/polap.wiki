@@ -10,5 +10,7 @@ Welcome to the web_application wiki!
 * [[Etapp 7|Etapp 7]]
 
 Liikmed: [Johannes Taaniel Jürjo](https://github.com/Vares), [Karl Martin Teras](https://github.com/Teras23) ja [Andreas Vija](https://github.com/andreasvija)  
-Email: [karlnitram@gmail.com](mailto:karlnitram@gmail.com)
+Kontakt:  
+Karl Martin Teras  
+[karl.martin@ter.as](mailto:karl.martin@ter.as)
 
