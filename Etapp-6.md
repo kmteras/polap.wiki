@@ -1,3 +1,8 @@
-* Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (6p)
-* Automaattestid (6p)
-* Jõudlustestid (6p)
+| Ülesanne | Etapp | Punktid |
+| --- | --- | --- |
+| Päringute arvu ja mahu piiramine | 6. | 6p |
+| Automaattestid | 6. | 6p |
+| Jõudlustestid | 6. | 6p |
+
+Kokku punkte:
+
