@@ -9,4 +9,6 @@ Welcome to the web_application wiki!
 * [[Etapp 6|Etapp 6]]
 * [[Etapp 7|Etapp 7]]
 
-Liikmed: [Johannes Taaniel Jürjo](https://github.com/Vares), [Karl Martin Teras](https://github.com/Teras23) ja [Andreas Vija](https://github.com/andreasvija)
+Liikmed: [Johannes Taaniel Jürjo](https://github.com/Vares), [Karl Martin Teras](https://github.com/Teras23) ja [Andreas Vija](https://github.com/andreasvija)  
+Email: [karlnitram@gmail.com](mailto:karlnitram@gmail.com?subject=[GitHub] Source )
+
