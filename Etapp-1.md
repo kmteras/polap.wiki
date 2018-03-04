@@ -7,6 +7,7 @@
 | Andmete salvestamine andmebaasi | 3. | 1,4p |
 | Andmebaasi andmete esitamine (sh. JOIN lause) | 3. | 1,4p |
 | Agregeeritud andmete esitamine | 3. | 1,4p |
+| AJAX kasutamine | 4. | 4.8p |
 | Külastajate statistika kogumine | 5. | 10.8p |
 
-Kokku punkte: 30p
+Projekteeritud punktid: 34.8p
