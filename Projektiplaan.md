@@ -1,11 +1,10 @@
 * [Spring boot](https://projects.spring.io/spring-boot/)
 * * Spring MVC
-* * Spring Security?
+* * Spring Security - tulevikus
 * [MySQL](https://www.mysql.com/) database
 * [Thymeleaf](https://www.thymeleaf.org/) templates
 * [Materialize](http://materializecss.com/) CSS/JS
 * [jQuery](https://jquery.com/)
-* TBD
 
 Projekti interaktiivset prototüüpi näeb [siin](https://marvelapp.com/144j8gb6/).  
 
