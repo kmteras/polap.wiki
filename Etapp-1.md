@@ -17,12 +17,15 @@ Projekteeritud punktid: 34.8p
 Kutsutakse välja iga requesti puhul veebiserverisse, kui sellist OS juba lisatud ei ole.
 
 ## Andmete esitamine andmebaasist
-[link](https://github.com/Teras23/poll_application/blob/01c19ab15f1ed0dd70e18148e56de8f49ba70f82/src/main/java/com/eucolus/poll/Repositories/RequestRepository.java#L24)
+[link](https://github.com/Teras23/poll_application/blob/01c19ab15f1ed0dd70e18148e56de8f49ba70f82/src/main/java/com/eucolus/poll/Repositories/RequestRepository.java#L24)  
 
 ## Andmebaasi andmete esitamine 
-[link](https://github.com/Teras23/poll_application/blob/01c19ab15f1ed0dd70e18148e56de8f49ba70f82/src/main/java/com/eucolus/poll/Repositories/RequestRepository.java#L24)
+[link](https://github.com/Teras23/poll_application/blob/01c19ab15f1ed0dd70e18148e56de8f49ba70f82/src/main/java/com/eucolus/poll/Repositories/RequestRepository.java#L24)  
 
 ## AJAX kasutamine
+[link](https://github.com/Teras23/poll_application/blob/master/src/main/resources/static/js/statistics.js)  
+Graafikud luuakse javascriptis andmete järgi, mis saadakse kätte eraldi päringuga.
+
 ## Külastajate statistika kogumine
 [link](http://eucolus.com/statistics)  
 Iga päringuga salvestatakse, päringu aeg, ip, browseri tüüp, operatsioonisüsteemi tüüp ja kuhu päring tehti.
