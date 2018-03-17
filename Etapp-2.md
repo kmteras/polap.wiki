@@ -8,4 +8,5 @@
 | Veebilehel sisu esitamine kaardil | 4. | 4,2p |
 | Mitmekeelne kasutajaliides | 4. | 4,2p |
 | Otsingumootoritele optimeerimine | 4. | 4,2p |
+
 Kokku punkte: 18,6p
