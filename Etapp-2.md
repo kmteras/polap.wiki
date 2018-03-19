@@ -8,3 +8,9 @@
 | Otsingumootoritele optimeerimine | 4. | 4,2p |
 
 Kokku punkte: 19,2p
+
+## XML-põhiste keelte kooskasutus
+Thymeleafi template language.
+
+## Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
+Küsimuste leht.
