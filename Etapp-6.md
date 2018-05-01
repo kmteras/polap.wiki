@@ -8,7 +8,7 @@
 | Andmete surumine (st. data push) | 4. | 2.4p |
 | Pangalingi kasutamine | 4. | 2.4p |
 | Võrguühenduseta kasutatav vähemalt osa funktsionaalsust | 4. | 2.4p |
-| Autentimine (ID-kaart või Smart ID) | 5. | 6p |
+| Autentimine (ID-kaart või Smart ID) | 4. | 6p |
 | Automaattestid | 6. | 6p |
 | Jõudlustestid | 6. | 6p |
 
