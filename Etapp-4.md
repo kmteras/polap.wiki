@@ -1,5 +1,1 @@
-| Ülesanne | Etapp | Punktid |
-| --- | --- | --- |
-
-
-Kokku punkte:
+Selleks etapiks ei tehtud midagi.
