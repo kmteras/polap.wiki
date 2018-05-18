@@ -7,6 +7,7 @@ Welcome to the web_application wiki!
 * [[Etapp 4]]
 * [[Etapp 5]]
 * [[Etapp 6]]
+* [[Etapp 7]]
 
 Liikmed: [Johannes Taaniel Jürjo](https://github.com/Vares), [Karl Martin Teras](https://github.com/Teras23) ja [Andreas Vija](https://github.com/andreasvija)  
 Kontakt:  
